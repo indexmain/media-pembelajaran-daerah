@@ -1,0 +1,484 @@
+/* ======================================
+   GOOGLE FONT
+====================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ======================================
+   RESET
+====================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ======================================
+   BODY
+====================================== */
+
+body{
+
+    background:linear-gradient(135deg,#E3F2FD,#FFFDE7,#E8F5E9);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+/* ======================================
+   QUIZ BOX
+====================================== */
+
+.quiz-box{
+
+    width:900px;
+
+    max-width:100%;
+
+    background:#ffffff;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    border:6px solid #FFD54F;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+    animation:muncul .7s ease;
+
+}
+
+/* ======================================
+   JUDUL
+====================================== */
+
+h2{
+
+    text-align:center;
+
+    color:#1d3557;
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+
+/* ======================================
+   PROGRESS
+====================================== */
+
+#progress{
+
+    background:#1976D2;
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:10px;
+
+    display:inline-block;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+/* ======================================
+   TIMER
+====================================== */
+
+#timer{
+
+    margin-top:15px;
+
+    margin-bottom:20px;
+
+    font-size:22px;
+
+    color:#E53935;
+
+    font-weight:bold;
+
+}
+
+/* ======================================
+   PERTANYAAN
+====================================== */
+
+#pertanyaan{
+
+    margin-top:20px;
+
+    margin-bottom:25px;
+
+    text-align:center;
+
+    font-size:28px;
+
+    color:#1d3557;
+
+    line-height:45px;
+
+    word-wrap:break-word;
+
+}
+
+/* ======================================
+   GAMBAR
+====================================== */
+
+#gambar{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+#gambar img{
+
+    max-width:350px;
+
+    width:100%;
+
+    border-radius:20px;
+
+    border:5px solid #FFD54F;
+
+    padding:10px;
+
+    background:white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+/* ======================================
+   AUDIO
+====================================== */
+
+#audio{
+
+    margin-bottom:25px;
+
+}
+
+audio{
+
+    width:100%;
+
+}
+
+/* ======================================
+   PILIHAN JAWABAN
+====================================== */
+
+.opsi{
+
+    width:100%;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:18px;
+
+    margin-top:18px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#F5F5F5;
+
+    border:3px solid #90CAF9;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    color:#1d3557;
+
+    text-align:left;
+
+}
+
+/* Hover */
+
+.opsi:hover{
+
+    background:#BBDEFB;
+
+    border-color:#1976D2;
+
+    transform:translateX(8px);
+
+}
+
+/* Klik */
+
+.opsi:active{
+
+    transform:scale(.98);
+
+}
+
+/* ======================================
+   HURUF A B C D
+====================================== */
+
+.huruf{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    background:#FFD54F;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#1d3557;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    flex-shrink:0;
+
+    box-shadow:0 5px 10px rgba(0,0,0,.2);
+
+}
+
+/* ======================================
+   ANIMASI
+====================================== */
+
+@keyframes muncul{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ======================================
+   RESPONSIVE TABLET
+====================================== */
+
+@media(max-width:768px){
+
+.quiz-box{
+
+    padding:25px;
+
+}
+
+h2{
+
+    font-size:28px;
+
+}
+
+#pertanyaan{
+
+    font-size:22px;
+
+    line-height:35px;
+
+}
+
+#gambar img{
+
+    max-width:250px;
+
+}
+
+.opsi{
+
+    font-size:18px;
+
+    padding:15px;
+
+}
+
+.huruf{
+
+    width:45px;
+
+    height:45px;
+
+    font-size:20px;
+
+}
+
+}
+
+/* ======================================
+   RESPONSIVE HP
+====================================== */
+
+@media(max-width:480px){
+
+.quiz-box{
+
+    padding:20px;
+
+}
+
+h2{
+
+    font-size:24px;
+
+}
+
+#progress{
+
+    font-size:15px;
+
+}
+
+#timer{
+
+    font-size:18px;
+
+}
+
+#pertanyaan{
+
+    font-size:18px;
+
+    line-height:30px;
+
+}
+
+#gambar img{
+
+    max-width:200px;
+
+}
+
+.opsi{
+
+    font-size:16px;
+
+    padding:12px;
+
+    gap:12px;
+
+}
+
+.huruf{
+
+    width:38px;
+
+    height:38px;
+
+    font-size:18px;
+
+}
+
+}
+
+/*=================================
+        MENU ATAS
+=================================*/
+
+.menu-atas{
+
+display:flex;
+
+justify-content:flex-end;
+
+margin-bottom:20px;
+
+}
+
+/*=================================
+        BUTTON HOME
+=================================*/
+
+.btn-home{
+
+width:auto;
+
+padding:12px 20px;
+
+background:#43A047;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+transition:.3s;
+
+}
+
+.btn-home:hover{
+
+background:#2E7D32;
+
+transform:translateY(-2px);
+
+box-shadow:0 8px 15px rgba(0,0,0,.2);
+
+}
+
+.btn-home i{
+
+font-size:18px;
+
+}

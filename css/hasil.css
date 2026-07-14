@@ -1,0 +1,409 @@
+/*==================================================
+    GOOGLE FONT
+==================================================*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*==================================================
+    RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/*==================================================
+    BODY
+==================================================*/
+
+body{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+
+    background:
+    linear-gradient(rgba(15,40,80,.70),rgba(15,40,80,.70)),
+    url("../assets/gambar/bg-hasil.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+}
+
+/*==================================================
+    CARD HASIL
+==================================================*/
+
+.hasil{
+
+    width:600px;
+
+    max-width:100%;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:40px;
+
+    text-align:center;
+
+    border:8px solid #FFD54F;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+    animation:zoomMasuk .8s;
+
+    position:relative;
+
+}
+
+/*==================================================
+    ICON
+==================================================*/
+
+.hasil::before{
+
+    content:"🏆";
+
+    display:block;
+
+    font-size:80px;
+
+    margin-bottom:10px;
+
+}
+
+/*==================================================
+    JUDUL
+==================================================*/
+
+.hasil h1{
+
+    color:#1d3557;
+
+    font-size:38px;
+
+    margin-bottom:10px;
+
+}
+
+.hasil h1::after{
+
+    content:"";
+
+    width:90px;
+
+    height:5px;
+
+    background:#FFD54F;
+
+    display:block;
+
+    margin:15px auto;
+
+    border-radius:20px;
+
+}
+
+/*==================================================
+    SUBTITLE
+==================================================*/
+
+.hasil p{
+
+    font-size:18px;
+
+    color:#666;
+
+    margin-bottom:25px;
+
+}
+
+/*==================================================
+    NILAI
+==================================================*/
+
+#nilai{
+
+    width:170px;
+
+    height:170px;
+
+    margin:25px auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#FFD54F,#FFB300);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:60px;
+
+    font-weight:bold;
+
+    color:#1d3557;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+/*==================================================
+    BENAR
+==================================================*/
+
+#benar{
+
+    margin-top:25px;
+
+    background:#E8F5E9;
+
+    color:#2E7D32;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+/*==================================================
+    SALAH
+==================================================*/
+
+#salah{
+
+    margin-top:15px;
+
+    background:#FFEBEE;
+
+    color:#C62828;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+/*==================================================
+    BUTTON
+==================================================*/
+
+button{
+
+    width:100%;
+
+    padding:16px;
+
+    margin-top:20px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+/* Tombol Ulang */
+
+button:first-of-type{
+
+    background:#43A047;
+
+    color:white;
+
+}
+
+button:first-of-type:hover{
+
+    background:#2E7D32;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+/* Tombol Home */
+
+button:last-of-type{
+
+    background:#1d3557;
+
+    color:white;
+
+}
+
+button:last-of-type:hover{
+
+    background:#294c86;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+/*==================================================
+    UCAPAN
+==================================================*/
+
+.pesan{
+
+    margin-top:25px;
+
+    color:#555;
+
+    font-size:18px;
+
+    line-height:30px;
+
+}
+
+/*==================================================
+    ANIMASI
+==================================================*/
+
+@keyframes zoomMasuk{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==================================================
+    RESPONSIVE TABLET
+==================================================*/
+
+@media(max-width:768px){
+
+.hasil{
+
+    padding:30px;
+
+}
+
+.hasil h1{
+
+    font-size:30px;
+
+}
+
+#nilai{
+
+    width:140px;
+
+    height:140px;
+
+    font-size:48px;
+
+}
+
+#benar,
+#salah{
+
+    font-size:18px;
+
+}
+
+}
+
+/*==================================================
+    RESPONSIVE HP
+==================================================*/
+
+@media(max-width:480px){
+
+.hasil{
+
+    padding:25px;
+
+}
+
+.hasil::before{
+
+    font-size:60px;
+
+}
+
+.hasil h1{
+
+    font-size:24px;
+
+}
+
+.hasil p{
+
+    font-size:15px;
+
+}
+
+#nilai{
+
+    width:120px;
+
+    height:120px;
+
+    font-size:40px;
+
+}
+
+#benar,
+#salah{
+
+    font-size:16px;
+
+}
+
+button{
+
+    font-size:16px;
+
+    padding:14px;
+
+}
+
+}

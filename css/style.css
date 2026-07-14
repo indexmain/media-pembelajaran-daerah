@@ -1,0 +1,171 @@
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:Poppins,sans-serif;
+
+}
+
+body{
+
+overflow:hidden;
+
+}
+
+.splash{
+
+position:relative;
+
+width:100%;
+
+height:100vh;
+
+}
+
+.bg{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+.overlay{
+
+position:absolute;
+
+top:0;
+
+left:0;
+
+right:0;
+
+bottom:0;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+background:rgba(0,0,0,.30);
+
+color:white;
+
+animation:fade 2s;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+.overlay h1{
+
+font-size:60px;
+
+margin:10px;
+
+}
+
+.overlay h2{
+
+font-size:28px;
+
+}
+
+.overlay p{
+
+font-size:20px;
+
+margin-bottom:40px;
+
+}
+
+.loader{
+
+width:320px;
+
+height:12px;
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+margin-bottom:15px;
+
+}
+
+.loading{
+
+height:100%;
+
+width:0;
+
+background:#ffcc33;
+
+animation:load 3s linear forwards;
+
+}
+
+@keyframes load{
+
+100%{
+
+width:100%;
+
+}
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+/*==========================================
+        VERSI APLIKASI
+==========================================*/
+
+.app-version{
+
+    margin-top:30px;
+
+    font-size:17px;
+
+    color:#ffffff;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    opacity:.95;
+
+    text-shadow:2px 2px 6px rgba(0,0,0,.4);
+
+}

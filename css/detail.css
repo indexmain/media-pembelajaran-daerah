@@ -1,0 +1,567 @@
+/*=====================================================
+            GOOGLE FONT
+=====================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/*=====================================================
+            RESET
+=====================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f6fa;
+    color:#333;
+}
+
+/*=====================================================
+            HEADER
+=====================================================*/
+
+.header{
+
+    width:100%;
+
+    background:#1d3557;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 60px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+
+}
+
+.logo{
+
+    font-size:24px;
+
+    font-weight:700;
+
+}
+
+.logo i{
+
+    color:#FFD54F;
+
+    margin-right:10px;
+
+}
+
+.btn-kembali{
+
+    background:#FFD54F;
+
+    color:#1d3557;
+
+    text-decoration:none;
+
+    padding:12px 22px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-kembali:hover{
+
+    background:#FFC107;
+
+    transform:translateY(-2px);
+
+}
+
+/*=====================================================
+            CONTAINER
+=====================================================*/
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+}
+
+/*=====================================================
+            TOP DETAIL
+=====================================================*/
+
+.detail-top{
+
+    display:grid;
+
+    grid-template-columns:45% 55%;
+
+    gap:35px;
+
+    align-items:flex-start;
+
+}
+
+/*=====================================================
+            GAMBAR
+=====================================================*/
+
+.gambar-box{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.gambar-box img{
+
+    width:100%;
+
+    height:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.gambar-box:hover img{
+
+    transform:scale(1.05);
+
+}
+
+/*=====================================================
+            INFO
+=====================================================*/
+
+.info-box{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.info-box h1{
+
+    color:#0d4b8f;
+
+    font-size:50px;
+
+    margin-bottom:15px;
+
+}
+
+/*=====================================================
+            ASAL DAERAH
+=====================================================*/
+
+.asal{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+}
+
+.asal i{
+
+    color:#e53935;
+
+    font-size:28px;
+
+}
+
+.asal a{
+
+    color:#e53935;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.asal a:hover{
+
+    color:#c62828;
+
+    text-decoration:underline;
+
+}
+
+hr{
+
+    margin:25px 0;
+
+    border:none;
+
+    border-top:1px solid #ddd;
+
+}
+
+/*=====================================================
+            AUDIO
+=====================================================*/
+
+.info-box h2{
+
+    color:#1d3557;
+
+    margin-bottom:15px;
+
+    font-size:30px;
+
+}
+
+audio{
+
+    width:100%;
+
+}
+
+/*=====================================================
+            CARD
+=====================================================*/
+
+.card{
+
+    margin-top:35px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.10);
+
+}
+
+.card h2{
+
+    color:#1d3557;
+
+    margin-bottom:15px;
+
+    font-size:34px;
+
+}
+
+.card p{
+
+    font-size:20px;
+
+    line-height:38px;
+
+    text-align:justify;
+
+}
+
+/*=====================================================
+            FAKTA MENARIK
+=====================================================*/
+
+.fakta{
+
+    margin-top:35px;
+
+    background:#FFF8E1;
+
+    border-left:8px solid #FFA000;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.10);
+
+}
+
+.judul-fakta{
+
+    font-size:32px;
+
+    color:#d17b00;
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+
+}
+
+.fakta p{
+
+    font-size:20px;
+
+    line-height:36px;
+
+}
+
+/*=====================================================
+            RESPONSIVE TABLET
+=====================================================*/
+
+@media(max-width:992px){
+
+.detail-top{
+
+    grid-template-columns:1fr;
+
+}
+
+.info-box h1{
+
+    font-size:40px;
+
+}
+
+.card h2{
+
+    font-size:30px;
+
+}
+
+}
+
+/*=====================================================
+            RESPONSIVE HP
+=====================================================*/
+
+@media(max-width:768px){
+
+.header{
+
+    flex-direction:column;
+
+    gap:15px;
+
+    padding:20px;
+
+    text-align:center;
+
+}
+
+.logo{
+
+    font-size:20px;
+
+}
+
+.container{
+
+    width:95%;
+
+}
+
+.info-box{
+
+    padding:20px;
+
+}
+
+.info-box h1{
+
+    font-size:32px;
+
+}
+
+.asal{
+
+    font-size:20px;
+
+}
+
+.card{
+
+    padding:20px;
+
+}
+
+.card h2{
+
+    font-size:26px;
+
+}
+
+.card p{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+.judul-fakta{
+
+    font-size:26px;
+
+}
+
+.fakta p{
+
+    font-size:17px;
+
+    line-height:30px;
+
+}
+
+}
+
+/*====================================
+        POPUP GAMBAR
+====================================*/
+
+.popup-gambar{
+
+display:none;
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.85);
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+animation:fade .3s;
+
+}
+
+/* Gambar */
+
+.popup-gambar img{
+
+max-width:85%;
+
+max-height:85%;
+
+border-radius:20px;
+
+box-shadow:0 10px 35px rgba(0,0,0,.5);
+
+animation:zoom .3s;
+
+}
+
+/* Tombol X */
+
+.tutup{
+
+position:absolute;
+
+top:25px;
+
+right:40px;
+
+font-size:55px;
+
+color:white;
+
+cursor:pointer;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.tutup:hover{
+
+transform:rotate(90deg);
+
+color:#FFD54F;
+
+}
+
+/* Cursor */
+
+.gambar-box img{
+
+cursor:pointer;
+
+}
+
+/* Animasi */
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+@keyframes zoom{
+
+from{
+
+transform:scale(.7);
+
+}
+
+to{
+
+transform:scale(1);
+
+}
+
+}

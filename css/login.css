@@ -1,0 +1,369 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+body{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(rgba(15,35,70,.65),rgba(15,35,70,.65)),
+    url("../assets/gambar/splash.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    overflow:hidden;
+
+}
+
+/* ===========================
+   BACKGROUND ANIMATION
+=========================== */
+
+body::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:700px;
+    height:700px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:50%;
+
+    top:-250px;
+    left:-250px;
+
+    animation:putar 15s linear infinite;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    background:rgba(255,255,255,.05);
+
+    border-radius:50%;
+
+    right:-180px;
+    bottom:-180px;
+
+    animation:putar2 18s linear infinite;
+
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+
+    width:380px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+    animation:muncul 1s ease;
+
+}
+
+/* ===========================
+   JUDUL
+=========================== */
+
+.card h2{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:30px;
+
+    margin-bottom:8px;
+
+}
+
+.card h2::after{
+
+    content:"";
+
+    display:block;
+
+    width:70px;
+
+    height:4px;
+
+    background:#FFD54F;
+
+    margin:12px auto;
+
+    border-radius:10px;
+
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:12px 0;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.90);
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+input:focus{
+
+    transform:scale(1.02);
+
+    box-shadow:0 0 12px rgba(255,213,79,.7);
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:20px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#FFD54F;
+
+    color:#1f355e;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#FFC107;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+
+}
+
+/* ===========================
+   TEXT
+=========================== */
+
+p{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    color:white;
+
+    font-size:14px;
+
+}
+
+a{
+
+    color:#FFD54F;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ===========================
+   ANIMASI
+=========================== */
+
+@keyframes muncul{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes putar{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes putar2{
+
+    from{
+
+        transform:rotate(360deg);
+
+    }
+
+    to{
+
+        transform:rotate(0deg);
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+    .card{
+
+        width:90%;
+
+        padding:30px;
+
+    }
+
+    .card h2{
+
+        font-size:25px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .card{
+
+        width:92%;
+
+        padding:25px;
+
+    }
+
+    input{
+
+        padding:13px;
+
+    }
+
+    button{
+
+        padding:13px;
+
+    }
+
+}

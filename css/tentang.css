@@ -1,0 +1,480 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+
+    background:#1d3557;
+
+    color:white;
+
+    padding:20px 40px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+header a{
+
+    color:white;
+
+    text-decoration:none;
+
+}
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:40px 20px;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:30px;
+
+    margin-bottom:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.logo{
+
+    width:140px;
+
+    display:block;
+
+    margin:auto;
+
+}
+
+.card h1{
+
+    text-align:center;
+
+    color:#1d3557;
+
+    margin-top:15px;
+
+}
+
+.sub{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-top:10px;
+
+}
+
+.card h2{
+
+    color:#1d3557;
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    line-height:30px;
+
+    text-align:justify;
+
+}
+
+ul{
+
+    padding-left:20px;
+
+}
+
+ul li{
+
+    margin:12px 0;
+
+}
+
+.tech{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+.tech span{
+
+    background:#1d3557;
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+}
+
+table{
+
+    width:100%;
+
+}
+
+table td{
+
+    padding:10px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+footer{
+
+    background:#1d3557;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:30px;
+
+}
+
+/*=========================================
+        INFORMASI APLIKASI
+=========================================*/
+
+.info-versi{
+
+margin-top:10px;
+
+}
+
+.info-versi table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:15px;
+
+}
+
+.info-versi td{
+
+padding:14px 12px;
+
+border-bottom:1px solid #e5e5e5;
+
+font-size:16px;
+
+}
+
+.info-versi td:first-child{
+
+width:180px;
+
+font-weight:600;
+
+color:#1d3557;
+
+}
+
+.info-versi td:nth-child(2){
+
+width:20px;
+
+text-align:center;
+
+font-weight:bold;
+
+}
+
+.info-versi td:last-child{
+
+color:#555;
+
+}
+
+.info-versi tr:hover{
+
+background:#f8f9fc;
+
+transition:.3s;
+
+}
+
+/*=========================================
+        PROFIL PENGEMBANG
+=========================================*/
+
+.developer-header{
+
+display:flex;
+
+align-items:center;
+
+gap:25px;
+
+margin-bottom:25px;
+
+}
+
+.foto-profil{
+
+width:120px;
+
+height:120px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:5px solid #FFD54F;
+
+box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+transition:.4s;
+
+cursor:pointer;
+
+}
+
+.foto-profil:hover{
+
+transform:scale(1.08) rotate(5deg);
+
+}
+
+.developer-info{
+
+flex:1;
+
+}
+
+.developer-info h2{
+
+margin-bottom:8px;
+
+color:#1d3557;
+
+}
+
+.developer-info h3{
+
+font-size:26px;
+
+margin-bottom:5px;
+
+color:#222;
+
+}
+
+.developer-info p{
+
+font-size:17px;
+
+color:#555;
+
+margin-bottom:5px;
+
+}
+
+.developer-info span{
+
+font-size:15px;
+
+color:#888;
+
+}
+
+/*=========================================
+      KONTAK
+=========================================*/
+
+.developer-contact{
+
+margin-top:30px;
+
+}
+
+.developer-contact h3{
+
+margin-bottom:20px;
+
+color:#1d3557;
+
+}
+
+.contact{
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+padding:18px;
+
+margin-top:15px;
+
+border-radius:15px;
+
+background:white;
+
+text-decoration:none;
+
+box-shadow:0 8px 18px rgba(0,0,0,.10);
+
+transition:.35s;
+
+}
+
+.contact:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 30px rgba(0,0,0,.18);
+
+}
+
+.contact i{
+
+font-size:42px;
+
+width:55px;
+
+text-align:center;
+
+}
+
+.contact span{
+
+display:block;
+
+font-size:18px;
+
+font-weight:600;
+
+color:#1d3557;
+
+}
+
+.contact small{
+
+font-size:15px;
+
+color:#666;
+
+}
+
+/* WhatsApp */
+
+.whatsapp i{
+
+color:#25D366;
+
+}
+
+.whatsapp:hover{
+
+background:#f3fff6;
+
+}
+
+/* Instagram */
+
+.instagram i{
+
+    color:#E1306C;
+
+}
+
+.instagram:hover{
+
+    background:#FFF0F6;
+
+}
+
+/* Email */
+
+.email i{
+
+color:#EA4335;
+
+}
+
+.email:hover{
+
+background:#fff5f5;
+
+}
+
+/*=========================================
+      RESPONSIVE
+=========================================*/
+
+@media(max-width:768px){
+
+.developer-header{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.foto-profil{
+
+width:100px;
+
+height:100px;
+
+}
+
+.developer-info h3{
+
+font-size:22px;
+
+}
+
+.contact{
+
+padding:15px;
+
+}
+
+}

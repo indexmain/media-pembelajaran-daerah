@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detail Alat Musik</title>
+
+    <!-- Font Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/detail.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= HEADER ========================= -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-music"></i>
+
+            Media Pembelajaran Alat Musik Daerah
+
+        </div>
+
+        <a href="belajar.html" class="btn-kembali">
+
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Kembali
+
+        </a>
+
+    </header>
+
+    <!-- ========================= CONTAINER ========================= -->
+
+    <div class="container">
+
+        <!-- ========================= BAGIAN ATAS ========================= -->
+
+        <div class="detail-top">
+
+            <!-- Gambar -->
+
+            <div class="gambar-box">
+
+                <img id="gambar">
+
+            </div>
+
+            <!-- Informasi -->
+
+            <div class="info-box">
+
+                <!-- Nama -->
+
+                <h1 id="nama"></h1>
+
+                <!-- Asal -->
+
+                <div class="asal">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <a id="maps" target="_blank">
+
+                        <span id="asal"></span>
+
+                    </a>
+
+                </div>
+
+                <hr>
+
+                <!-- Audio -->
+
+                <h2>
+
+                    <i class="fa-solid fa-volume-high"></i>
+
+                    Audio
+
+                </h2>
+
+                <audio id="audio" controls></audio>
+
+            </div>
+
+        </div>
+
+        <!-- ========================= DESKRIPSI ========================= -->
+
+        <section class="card">
+
+            <h2>Deskripsi</h2>
+
+            <p id="deskripsi"></p>
+
+        </section>
+
+        <!-- ========================= CARA ========================= -->
+
+        <section class="card">
+
+            <h2>Cara Memainkan</h2>
+
+            <p id="cara"></p>
+
+        </section>
+
+        <!-- ========================= FUNGSI ========================= -->
+
+        <section class="card">
+
+            <h2>Fungsi</h2>
+
+            <p id="fungsi"></p>
+
+        </section>
+
+        <!-- ========================= FAKTA ========================= -->
+
+        <section class="fakta">
+
+            <div class="judul-fakta">
+
+                💡 Fakta Menarik
+
+            </div>
+
+            <p id="fakta"></p>
+
+        </section>
+
+    </div>
+
+    <!-- ==========================================
+     POPUP GAMBAR
+    ========================================== -->
+
+    <div id="popupGambar" class="popup-gambar">
+
+        <span class="tutup" onclick="tutupGambar()">
+
+            &times;
+
+    </span>
+
+    <img id="gambarPopup">
+
+    </div>
+
+    <!-- ========================= JS ========================= -->
+
+    <script src="js/data.js"></script>
+
+    <script src="js/detail.js"></script>
+
+</body>
+
+</html>
